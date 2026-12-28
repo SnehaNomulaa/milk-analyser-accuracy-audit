@@ -1,0 +1,8 @@
+analyser_id,centre_code,measure,species,fault_start,fault_end,litres_affected,bias_used,estimated_inr,direction,method_note
+A05,C05,FAT,buffalo,2026-09-14,2026-11-29,240415.2,-0.2507,-187282.9175,Underpayment,Species-wise mean FAT bias after firmware update. Milk density: 1.030 kg/litre; applicable payment cycle rates used.
+A09,C09,FAT,cow,2026-09-05,2026-10-23,124263.8,-0.0206,-7859.058,Underpayment,Species-wise mean measurement bias during tubing fault period. Milk density: 1.030 kg/litre; applicable payment cycle rates used.
+A09,C09,FAT,buffalo,2026-09-05,2026-10-23,125807.7,-0.0852,-32967.5497,Underpayment,Species-wise mean measurement bias during tubing fault period. Milk density: 1.030 kg/litre; applicable payment cycle rates used.
+A09,C09,SNF,cow,2026-09-05,2026-10-23,124263.8,-0.0555,-18937.8933,Underpayment,Species-wise mean measurement bias during tubing fault period. Milk density: 1.030 kg/litre; applicable payment cycle rates used.
+A09,C09,SNF,buffalo,2026-09-05,2026-10-23,125807.7,0.0105,3633.2418,Overpayment,Species-wise mean measurement bias during tubing fault period. Milk density: 1.030 kg/litre; applicable payment cycle rates used.
+A12,C12,SNF,cow,2026-10-01,2026-11-29,141848.0,0.25,98467.0178,Overpayment,Weekly species-wise SNF bias during calibration-related drift. Milk density: 1.030 kg/litre; applicable payment cycle rates used.
+A12,C12,SNF,buffalo,2026-10-01,2026-11-29,212816.6,0.2642,156071.0557,Overpayment,Weekly species-wise SNF bias during calibration-related drift. Milk density: 1.030 kg/litre; applicable payment cycle rates used.

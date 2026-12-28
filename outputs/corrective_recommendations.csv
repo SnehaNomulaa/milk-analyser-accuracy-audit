@@ -1,0 +1,4 @@
+analyser_id,status,suspected_root_cause,recommended_action,priority
+A05,FAIL,Firmware v3.2 update associated with buffalo FAT bias,Inspect firmware settings and recalibrate using buffalo milk reference samples.,High
+A09,WATCH,Replacement tubing and fat deposits in sensor chamber,Monitor performance after cleaning and original tubing restoration.,Medium
+A12,FAIL,Repeated calibration postponements and progressive SNF drift,Perform immediate calibration and verify SNF accuracy for both species.,High
